@@ -199,6 +199,12 @@ textarea {
   --govuk-success-colour: var(--ufti-success);
 }
 
+/* The Design System colours only its own govuk- classes. Text with none of them, such as a task's
+ * "Procedure" heading, would be the browser's black. */
+.govuk-template {
+  color: var(--ufti-on-surface);
+}
+
 ::selection {
   background: var(--ufti-selection);
   color: var(--ufti-on-surface);
